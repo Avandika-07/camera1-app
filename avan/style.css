@@ -1,0 +1,121 @@
+* {
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+.head img {
+    width: 350px;
+    height: 350px;
+    
+
+}
+
+.log {
+    display: flex;
+
+}
+
+.log i {
+    margin-top: 10px;
+    gap: 10px;
+  
+}
+
+.log h4 {
+    text-decoration: line-through;
+    display: inline;
+    margin-left: 100px;
+    color: rgb(190, 186, 180);
+
+}
+
+.log h5 {
+    text-decoration: line-through;
+    display: flex;
+    color: rgb(187, 179, 179);
+
+}
+
+.rup {
+    display: flex;
+    gap: 10px;
+}
+
+p {
+    color: rgb(170, 164, 164);
+    font-size: 20px;
+}
+
+h2 {
+    margin: 20px;
+}
+
+.clr {
+    display: flex;
+    gap: 150px;
+    color: rgb(78, 72, 72);
+
+}
+
+.clr h3 {
+    display: inline;
+    margin-top: 20px;
+    gap: 80px;
+}
+.qty{
+    display: flex;
+    gap: 170px;
+    margin-left: 20px;
+    
+}
+
+.add{
+    margin-right: 900px;
+    margin-top: 10px;
+}
+.cart{
+    margin-top: 10px;
+    font-size: 18px;
+    background-color: rgb(238, 150, 18);
+    color: white;
+    margin-left: 20px;
+}
+.photo img{
+    width: 90px;
+    height: 90px;
+    border-style: solid;
+    border-radius: 3px;
+    border-color: rgb(102, 99, 99);
+    padding: 5px;
+}
+.photo{
+    display: grid;
+    grid-template-columns: repeat(5,90px);
+    margin-top: 20px;
+    gap: 10px;
+    
+}
+.log{
+    margin-top: 50px;
+    margin-left: 50px;
+}
+button{
+    border-radius: 6px;
+    border-style: solid;
+    width: 150px;
+    height: 40px;
+    
+}
+.hlo{
+    width: 180px;
+    height: 30px;
+    border-radius: 5px;
+    padding: 3px;
+}
+.hmm{
+    width: 180px;
+    height: 30px;
+    border-radius: 5px;
+    padding: 3px;
+}
